@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ssurmic/ducky-stocks",
+  "title": "Ducky Stocks",
+  "description": "AI-native US stock research MCP server: SEC Form 4 insider buys, Congress and 13F filings, options gamma/OI walls, FINRA dark-pool ratios, USD liquidity, 14-day calendar, Signal Studio DuckyQL, and timestamped financial influencer views.",
+  "repository": {
+    "url": "https://github.com/ssurmic/ducky-stocks-mcp",
+    "source": "github"
+  },
+  "version": "1.0.6",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.duckybot.app/mcp"
+    }
+  ]
+}

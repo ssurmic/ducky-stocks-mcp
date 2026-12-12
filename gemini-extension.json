@@ -1,0 +1,15 @@
+{
+  "name": "ducky-stocks",
+  "version": "1.0.6",
+  "description": "US stock research MCP server: ~15s SEC Form 4 insider buys, Congress & 13F filings, options gamma/OI walls, FINRA dark-pool short ratios, USD liquidity, 14-day calendar, and timestamped EN/ZH financial influencer views.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "ducky-stocks": {
+      "description": "Ducky Stocks remote Streamable HTTP MCP server (43 tools, 6 resources, 6 prompts, 4 interactive MCP App views)",
+      "httpUrl": "https://api.duckybot.app/mcp?profile=gemini",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
