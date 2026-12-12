@@ -1,0 +1,22 @@
+name: Publish to Official MCP Registry
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate & publish server.json via GitHub OIDC
+        run: |
+          npx -y mcp-publisher validate
+          npx -y mcp-publisher login github-oidc
+          npx -y mcp-publisher publish
