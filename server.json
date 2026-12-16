@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ssurmic/ducky-stocks",
   "title": "Ducky Stocks",
-  "description": "AI-native US stock MCP: Form 4, Congress/OGE, 13F, options walls, dark pool & influencer views.",
+  "description": "AI-native US stock MCP: Form 4 buys & board links, Congress/OGE, 13F, options, dark pool & influencers.",
   "websiteUrl": "https://duckystocks.ai/en/developers/",
   "repository": {
     "url": "https://github.com/ssurmic/ducky-stocks-mcp",
     "source": "github"
   },
-  "version": "1.0.7",
+  "version": "1.0.8",
   "remotes": [
     {
       "type": "streamable-http",
