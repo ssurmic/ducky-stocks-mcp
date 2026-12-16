@@ -1,11 +1,11 @@
 {
   "name": "ducky-stocks",
-  "version": "1.0.7",
-  "description": "AI-native US stock research MCP server: near-real-time SEC Form 4 insider buys, Congress & OGE disclosures, 13F filings, options gamma/OI walls, FINRA dark-pool short ratios, market mood, and timestamped EN/ZH financial influencer views.",
+  "version": "1.0.8",
+  "description": "AI-native US stock intelligence MCP server: Form 4 open-market buys (10b5-1 separated + post-buy sale checks + multi-board connections), Congress & OGE disclosures, 78 institutional 13Fs, options walls, FINRA dark-pool flow, Market Mood, Signal Studio historical previews, and timestamped EN/ZH financial influencer views.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "ducky-stocks": {
-      "description": "Ducky Stocks remote Streamable HTTP MCP server with interactive MCP App views",
+      "description": "Ducky Stocks remote Streamable HTTP MCP server with keyless public research mode, OAuth personal sync, and interactive MCP App views",
       "httpUrl": "https://api.duckystocks.ai/mcp?profile=gemini",
       "oauth": {
         "enabled": true
