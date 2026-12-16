@@ -1,15 +1,13 @@
-# Ducky Stocks MCP (`duckybot.app`)
+# Ducky Stocks MCP (`duckystocks.ai`)
 
-Official remote MCP extension & registry manifest for **Ducky Stocks** — an AI-native US stock research workspace uniting SEC Form 4 insider filings (~15s detection, separating open-market cash buys from 10b5-1 plans), Congress STOCK Act trades, 13F institutional moves, options gamma/OI walls, FINRA off-exchange dark-pool short ratios, USD funding liquidity, 14-day market calendars, Signal Studio (DuckyQL), and timestamped EN/ZH financial influencer views.
+Official Gemini CLI extension & remote MCP manifest for **Ducky Stocks** (`https://duckystocks.ai`) — an AI-native US stock research platform and remote Streamable HTTP MCP server uniting near-real-time SEC Form 4 insider buys (separating open-market purchases from Rule 10b5-1 plans, with post-buy holding checks and shared board connections), US Congress & executive-branch OGE disclosures, 78 institutional 13F portfolios, options Call/Put walls, FINRA dark-pool short volume, Market Mood, Signal Studio historical previews, and timestamped English & Chinese financial influencer takes. More data layers are incoming.
 
-- **Remote MCP Endpoint (Streamable HTTP + OAuth 2.1):** `https://api.duckybot.app/mcp`
-- **Gemini Profile Endpoint:** `https://api.duckybot.app/mcp?profile=gemini`
-- **Interactive MCP Apps (SEP-1865 `text/html;profile=mcp-app`):**
-  - `ui://ducky/stock-cockpit-v2.html` — Candlestick signal trail, multi-stock side-by-side compare, options wall ladder, and dated signals
-  - `ui://ducky/market-pulse-v2.html` — Market mood, USD liquidity, 13-indicator movers, 14-day calendar, and oversold screen
-  - `ui://ducky/signal-studio-v2.html` — Signal Studio rule screens, backtests, and alert triage
-  - `ui://ducky/influencer-radar-v2.html` — Cross-creator bull/bear consensus heatboard, timestamped views, and stance flips
-- **Web App & Developer Docs:** [duckybot.app/en/developers/](https://duckybot.app/en/developers/)
+- **Keyless Public Research Endpoint (no login or API key):** `https://api.duckystocks.ai/mcp?profile=research`
+- **Full Remote MCP Endpoint (Streamable HTTP + OAuth):** `https://api.duckystocks.ai/mcp`
+- **Gemini Profile Endpoint:** `https://api.duckystocks.ai/mcp?profile=gemini`
+- **Developer Docs & Interactive Playground:** [duckystocks.ai/en/developers/](https://duckystocks.ai/en/developers/)
+- **MCP Setup & Comparison Guide:** [duckystocks.ai/en/stock-market-mcp-server/](https://duckystocks.ai/en/stock-market-mcp-server/)
+- **Machine-Readable Guides:** [`llms.txt`](https://duckystocks.ai/llms.txt) · [`llms-full.txt`](https://duckystocks.ai/llms-full.txt) · [`skill.md`](https://duckystocks.ai/skill.md)
 
 ## Install in Gemini CLI
 
@@ -19,10 +17,11 @@ gemini extensions install https://github.com/ssurmic/ducky-stocks-mcp
 
 ## Connect from Other AI Clients
 
-- **ChatGPT:** Listed publicly in ChatGPT Plugins / Apps as **Ducky Stocks**
-- **Claude:** Add custom connector `https://api.duckybot.app/mcp`
-- **Cursor / VS Code / Codex / Gemini CLI:** Connect via Streamable HTTP `https://api.duckybot.app/mcp` (see [duckybot.app/en/developers/](https://duckybot.app/en/developers/) for copy-paste configs)
+- **Claude Code:** `claude mcp add --transport http ducky https://api.duckystocks.ai/mcp?profile=research`
+- **Claude (Web / Desktop / Mobile):** Add custom remote MCP connector `https://api.duckystocks.ai/mcp`
+- **ChatGPT:** Connect remote MCP `https://api.duckystocks.ai/mcp` (ChatGPT App / Plugin submission in review)
+- **Cursor / Visual Studio Code / Codex / Grok:** Connect via Streamable HTTP `https://api.duckystocks.ai/mcp?profile=research` or `/mcp` — copy-paste configs at [duckystocks.ai/en/developers/](https://duckystocks.ai/en/developers/)
 
 ## Disclaimer
 
-Public market data, regulatory disclosures, and attributed commentary for research purposes only — not investment advice.
+Public market data, regulatory disclosures, and attributed commentary for research purposes only — not investment advice. Ducky Stocks does not publish financial influencer win-rate leaderboards and does not connect to a brokerage.
